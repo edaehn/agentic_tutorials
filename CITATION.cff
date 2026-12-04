@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Agentic tutorials"
+message: "If you use this software or the accompanying articles, please cite them as below."
+type: software
+authors:
+  - family-names: Daehnhardt
+    given-names: Elena
+    website: "https://daehnhardt.com"
+url: "https://daehnhardt.com"
+abstract: >-
+  Small runnable scripts that accompany posts on daehnhardt.com.
+  Each folder does one job, starting with a tool that installs
+  Claude skills locally or packages them as one plugin.
+keywords:
+  - claude-skills
+  - claude-plugins
+  - python
+  - ai-coding
+license: MIT
+version: 0.1.0
+date-released: "2026-12-04"
