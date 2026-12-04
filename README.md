@@ -1,6 +1,6 @@
 # Agentic tutorials
 
-Small, runnable pieces that go with posts on [daehnhardt.com](https://daehnhardt.com). One folder, one job. I add a folder when a post grows a script that is more useful outside the article than inside a code block.
+I kept finding a useful script buried in a post, and then copying it out by hand the next time I needed it. This repository is that copy, ready to run. One folder, one job, each one taken from a post on [daehnhardt.com](https://daehnhardt.com).
 
 | Folder | What it does | Post |
 | --- | --- | --- |
@@ -9,6 +9,8 @@ Small, runnable pieces that go with posts on [daehnhardt.com](https://daehnhardt
 | [redact_logs](redact_logs/) | Strip `sk-` API keys from a log and replace email addresses with a salted hash | [The digital butler or Trojan horse?](https://daehnhardt.com/blog/2026/03/27/your-digital-butler-or-a-leaky-sieve/) |
 
 Each folder has its own `README.md` with the commands. The post explains why. The folder is what you run.
+
+If a script saved you the afternoon, a star helps the next person find it.
 
 ## Licence and citation
 
