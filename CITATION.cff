@@ -6,6 +6,7 @@ authors:
   - family-names: Daehnhardt
     given-names: Elena
     website: "https://daehnhardt.com"
+repository-code: "https://github.com/edaehn/agentic_tutorials"
 url: "https://daehnhardt.com"
 abstract: >-
   Small runnable scripts that accompany posts on daehnhardt.com.
